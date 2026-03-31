@@ -24,9 +24,8 @@ const deviationChart = new DeviationChart('deviation-chart');
 const statusBar = new StatusBar(globe);
 const panel = new Panel(ws);
 
-let currentMode = 'path';
 let currentState = null;
-let subscriptionConfigs = {};  // name -> config from backend
+const subscriptionConfigs = {};  // name -> config from backend
 
 // -- WS event wiring --
 
@@ -105,8 +104,6 @@ function setMode(mode) {
     envEditor.deactivateObstacleMode();
     envEditor.deactivateKeepoutMode();
     envEditor.deactivateSelectMode();
-
-    currentMode = mode;
 
     // Activate new mode
     switch (mode) {

@@ -57,7 +57,7 @@ export class EnvEditor {
             }
         }, Cesium.ScreenSpaceEventType.LEFT_CLICK);
 
-        this._handler.setInputAction((click) => {
+        this._handler.setInputAction((_click) => {
             // Double-click closes the polygon
             if (this._keepoutVertices.length >= 3) {
                 this._ws.send({

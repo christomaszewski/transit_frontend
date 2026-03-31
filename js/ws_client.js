@@ -35,7 +35,7 @@ export class WSClient {
     _doConnect() {
         try {
             this._ws = new WebSocket(this._url);
-        } catch (e) {
+        } catch (_e) {
             this._scheduleReconnect();
             return;
         }

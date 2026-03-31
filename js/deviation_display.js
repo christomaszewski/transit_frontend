@@ -10,7 +10,7 @@ export class DeviationDisplay {
     }
 
     /** Update deviation visualization from deviation_update data. */
-    update(comparisons, userWaypoints, subscriptionData) {
+    update(comparisons, userWaypoints, _subscriptionData) {
         this.clear();
         if (!this._visible || !comparisons || comparisons.length === 0) return;
 

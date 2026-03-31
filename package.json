@@ -2,6 +2,7 @@
   "name": "transit-frontend",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "TRANSIT frontend - Cesium.js path planning interface",
   "scripts": {
     "lint": "eslint js/ --max-warnings 0",
